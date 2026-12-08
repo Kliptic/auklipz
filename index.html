@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Auklipz Creative Photography Portfolio by Aubrey Heffernan. Sports, portraits, automotive, and event photography.">
+<title>Auklipz | Aubrey Heffernan Photography</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap');
+:root{--wine:#390607;--wine2:#51090d;--pink:#bd2368;--pink2:#e84b91;--cream:#f6f0eb;--muted:#cbbab6;--ink:#180708}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--wine);color:var(--cream);font-family:'DM Sans',sans-serif}
+a{color:inherit;text-decoration:none}
+.nav{position:fixed;z-index:10;top:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:18px 6vw;background:rgba(35,3,5,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
+.brand{font-family:'Playfair Display',serif;font-size:1.35rem;letter-spacing:.08em}
+.brand span{color:var(--pink2)}
+.navlinks{display:flex;gap:25px;font-size:.78rem;text-transform:uppercase;letter-spacing:.12em}
+.navlinks a:hover{color:var(--pink2)}
+.hero{min-height:100vh;padding:150px 8vw 90px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:5vw;position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 45%,#711329 0,transparent 42%),linear-gradient(135deg,#260304,#4a080b 70%,#260304)}
+.hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(190,35,104,.24) 1.4px,transparent 1.4px);background-size:23px 23px;opacity:.4;mask-image:linear-gradient(90deg,transparent,black)}
+.hero-copy,.hero-art{position:relative;z-index:1}
+.eyebrow{color:#f18ab6;text-transform:uppercase;letter-spacing:.25em;font-size:.72rem;font-weight:700}
+h1{font:700 clamp(4.2rem,10vw,9rem)/.88 'Playfair Display',serif;letter-spacing:-.065em;margin:22px 0}
+h1 em{font-weight:500;color:#f08ab5}
+.hero p{max-width:540px;color:#e4d5d1;line-height:1.8;font-size:1.03rem}
+.cta{display:inline-block;margin-top:22px;padding:14px 22px;background:var(--pink);border-radius:2px;text-transform:uppercase;letter-spacing:.12em;font-size:.76rem;font-weight:700;transition:.2s}
+.cta:hover{background:var(--pink2);transform:translateY(-2px)}
+.hero-art{min-height:490px;border:1px solid rgba(255,255,255,.2);padding:15px;transform:rotate(2deg);background:rgba(255,255,255,.05);box-shadow:20px 25px 0 rgba(10,0,0,.22)}
+.hero-art img{width:100%;height:490px;object-fit:cover;display:block;filter:saturate(.88)}
+.hero-stamp{position:absolute;bottom:35px;left:-35px;background:var(--cream);color:var(--wine);padding:18px 22px;font:600 1.1rem 'Playfair Display',serif;transform:rotate(-5deg)}
+section{padding:105px 8vw}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:40px}
+.kicker{color:var(--pink2);font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700}
+h2{font:600 clamp(2.7rem,6vw,5rem)/1 'Playfair Display',serif;margin:10px 0 0;letter-spacing:-.04em}
+.section-head p{max-width:390px;color:var(--muted);line-height:1.7;margin:0}
+.about{background:#f1e9e4;color:var(--wine);display:grid;grid-template-columns:.8fr 1.2fr;gap:8vw;align-items:center}
+.about-mark{font:700 clamp(4rem,9vw,8rem)/.8 'Playfair Display',serif;color:var(--pink);letter-spacing:-.08em}
+.about-copy h2{font-size:clamp(2.6rem,5vw,4.4rem)}
+.about-copy p{line-height:1.9;color:#5e4141;max-width:650px}
+.services{background:#2b0406}
+.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}
+.service{padding:24px 20px;border:1px solid rgba(255,255,255,.16);min-height:145px;display:flex;flex-direction:column;justify-content:space-between;transition:.25s}
+.service:hover{background:var(--pink);border-color:var(--pink);transform:translateY(-5px)}
+.service small{color:#d9aab9;letter-spacing:.15em}
+.service strong{font:600 1.6rem 'Playfair Display',serif}
+.gallery-section{background:var(--wine)}
+.gallery-section:nth-of-type(even){background:#300507}
+.gallery-intro{display:flex;gap:30px;align-items:end;justify-content:space-between;margin-bottom:35px}
+.gallery-intro p{max-width:500px;color:var(--muted);line-height:1.8}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.shot{margin:0;position:relative;overflow:hidden;background:#1c0203;min-height:230px}
+.shot img{width:100%;height:330px;object-fit:cover;display:block;transition:transform .6s,filter .4s;filter:saturate(.9)}
+.shot:hover img{transform:scale(1.045);filter:saturate(1.12)}
+.shot figcaption{position:absolute;bottom:0;left:0;padding:10px 13px;background:rgba(25,0,2,.72);font-size:.62rem;letter-spacing:.18em}
+.contact{background:linear-gradient(120deg,#4d080e,#230304);text-align:center}
+.contact h2{font-size:clamp(3.5rem,8vw,7rem);max-width:900px;margin:18px auto}
+.contact p{color:#e2c9ca;line-height:1.8}
+.contact-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px}
+.contact-links a{border:1px solid rgba(255,255,255,.35);padding:13px 18px;font-size:.78rem;letter-spacing:.08em}
+.contact-links a:hover{background:var(--pink);border-color:var(--pink)}
+footer{padding:25px 8vw;display:flex;justify-content:space-between;gap:20px;color:#bda6a5;font-size:.72rem;letter-spacing:.08em}
+@media(max-width:800px){.nav{padding:15px 5vw}.navlinks{gap:12px;font-size:.62rem}.hero{grid-template-columns:1fr;padding:130px 7vw 75px}.hero-art{min-height:330px;max-width:500px}.hero-art img{height:330px}.about{grid-template-columns:1fr}.about-mark{font-size:5rem}.service-grid{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(2,1fr)}.section-head,.gallery-intro{display:block}.section-head p,.gallery-intro p{margin-top:18px}section{padding:75px 7vw}}
+@media(max-width:480px){.navlinks a:nth-child(2){display:none}.gallery{grid-template-columns:1fr}.shot img{height:360px}footer{display:block;line-height:2}}
+</style>
+</head>
+<body>
+<nav class="nav"><a class="brand" href="#top">AUKLIPZ<span>.</span></a><div class="navlinks"><a href="#about">About</a><a href="#work">Work</a><a href="#contact">Contact</a></div></nav>
+<header class="hero" id="top">
+ <div class="hero-copy"><div class="eyebrow">Creative portfolio · 2026</div><h1>Life in<br><em>focus.</em></h1>
+ <p>I'm Aubrey Heffernan, the photographer behind Auklipz. I capture people, action, cars, and the moments that make a story worth remembering.</p>
+ <a class="cta" href="#work">Explore my work</a></div>
+ <div class="hero-art"><img src="images/photo-01.jpeg" alt="Aubrey's photography portfolio"><div class="hero-stamp">Aubrey Heffernan · Photographer</div></div>
+</header>
+<section class="about" id="about"><div class="about-mark">GIRL<br>MEETS<br>CAMERA.</div><div class="about-copy"><div class="kicker">A little about me</div><h2>I've been reaching for a camera since I was three.</h2><p>My love for photography started when I was constantly carrying a camera around and taking pictures of everything and everyone. That childhood curiosity grew into a lifelong passion. I'm creative, outgoing, and always looking for a new perspective. I enjoy experimenting with different styles, subjects, and ideas.</p></div></section>
+<section class="services"><div class="kicker">What I can do</div><h2>Different subjects.<br>One point of view.</h2><div class="service-grid">
+ <a class="service" href="#sports"><small>01 / ACTION</small><strong>Sports</strong></a><a class="service" href="#portraits"><small>02 / PEOPLE</small><strong>Personals</strong></a><a class="service" href="#cars"><small>03 / MACHINES</small><strong>Cars</strong></a><a class="service" href="#events"><small>04 / MOMENTS</small><strong>Events</strong></a>
+</div></section>
+<section class="gallery-section" id="work"><div class="section-head"><div><div class="kicker">Selected work</div><h2>Through my lens.</h2></div><p>A collection of moments, details, and people. Select a category to explore the work.</p></div></section>
+<section class="gallery-section" id="sports"><div class="gallery-intro"><div><div class="kicker">01 / Sports</div><h2>In the moment.</h2></div><p>Energy, emotion, and split-second moments. From field hockey and soccer to the stories behind every play.</p></div><div class="gallery"><figure class="shot"><img loading="lazy" src="images/photo-02.jpeg" alt="Aubrey Heffernan photography portfolio frame 02"><figcaption>FRAME 02</figcaption></figure><figure class="shot"><img loading="lazy" src="images/photo-03.jpeg" alt="Aubrey Heffernan photography portfolio frame 03"><figcaption>FRAME 03</figcaption></figure><figure class="shot"><img loading="lazy" src="images/photo-04.jpeg" alt="Aubrey Heffernan photography portfolio frame 04"><figcaption>FRAME 04</figcaption></figure><figure class="shot"><img loading="lazy" src="images/photo-05.jpeg" alt="Aubrey Heffernan photography portfolio frame 05"><figcaption>FRAME 05</figcaption></figure><figure class="shot"><img loading="lazy" src="images/photo-06.jpeg" alt="Aubrey Heffernan photography portfolio frame 06"><figcaption>FRAME 06</figcaption></figure><figure class="shot"><img loading="lazy" src="images/photo-07.jpeg" alt="Aubrey Heffernan photography portfolio frame 07"><figcaption>FRAME 07</figcaption></figure></div></section>
+<section class="gallery-section" id="portraits"><div class="gallery-intro"><div><div class="kicker">02 / Personals</div><h2>People, naturally.</h2></div><p>Portraits that capture the person behind the picture, from graduation sessions to casual shoots and creative concepts.</p></div><div class="gallery"><figure class="shot"><img loading="lazy" src="images/photo-08.jpeg" alt="Aubrey Heffernan photography portfolio frame 08"><figcaption>FRAME 08</figcaption></figure><figure class="shot"><img loading="lazy" src="images/photo-09.jpeg" alt="Aubrey Heffernan photography portfolio frame 09"><figcaption>FRAME 09</figcaption></figure><figure class="shot"><img loading="lazy" src="images/photo-10.jpeg" alt="Aubrey Heffernan photography portfolio frame 10"><figcaption>FRAME 10</figcaption></figure><figure class="shot"><img loading="lazy" src="images/photo-12.jpeg" alt="Aubrey Heffernan photography portfolio frame 12"><figcaption>FRAME 12</figcaption></figure><figure class="shot"><img loading="lazy" src="images/photo-13.jpeg" alt="Aubrey Heffernan photography portfolio frame 13"><figcaption>FRAME 13</figcaption></figure><figure class="shot"><img loading="lazy" src="images/photo-14.jpeg" alt="Aubrey Heffernan photography portfolio frame 14"><figcaption>FRAME 14</figcaption></figure></div></section>
+<section class="gallery-section" id="cars"><div class="gallery-intro"><div><div class="kicker">03 / Cars</div><h2>Made to be seen.</h2></div><p>Clean exterior shots, unique angles, custom builds, engines, and the details that make every car different.</p></div><div class="gallery"><figure class="shot"><img loading="lazy" src="images/photo-15.jpeg" alt="Aubrey Heffernan photography portfolio frame 15"><figcaption>FRAME 15</figcaption></figure><figure class="shot"><img loading="lazy" src="images/photo-16.jpeg" alt="Aubrey Heffernan photography portfolio frame 16"><figcaption>FRAME 16</figcaption></figure><figure class="shot"><img loading="lazy" src="images/photo-17.jpeg" alt="Aubrey Heffernan photography portfolio frame 17"><figcaption>FRAME 17</figcaption></figure><figure class="shot"><img loading="lazy" src="images/photo-18.jpeg" alt="Aubrey Heffernan photography portfolio frame 18"><figcaption>FRAME 18</figcaption></figure><figure class="shot"><img loading="lazy" src="images/photo-19.jpeg" alt="Aubrey Heffernan photography portfolio frame 19"><figcaption>FRAME 19</figcaption></figure><figure class="shot"><img loading="lazy" src="images/photo-20.jpeg" alt="Aubrey Heffernan photography portfolio frame 20"><figcaption>FRAME 20</figcaption></figure></div></section>
+<section class="gallery-section" id="events"><div class="gallery-intro"><div><div class="kicker">04 / Events</div><h2>Keep the moment.</h2></div><p>Celebrations, school functions, and community gatherings. The people, details, and candid moments that bring it all together.</p></div><div class="gallery"><figure class="shot"><img loading="lazy" src="images/photo-21.jpeg" alt="Aubrey Heffernan photography portfolio frame 21"><figcaption>FRAME 21</figcaption></figure><figure class="shot"><img loading="lazy" src="images/photo-22.jpeg" alt="Aubrey Heffernan photography portfolio frame 22"><figcaption>FRAME 22</figcaption></figure><figure class="shot"><img loading="lazy" src="images/photo-23.jpeg" alt="Aubrey Heffernan photography portfolio frame 23"><figcaption>FRAME 23</figcaption></figure><figure class="shot"><img loading="lazy" src="images/photo-24.jpeg" alt="Aubrey Heffernan photography portfolio frame 24"><figcaption>FRAME 24</figcaption></figure></div></section>
+<section class="contact" id="contact"><div class="kicker">Have something coming up?</div><h2>Let's make<br>something memorable.</h2><p>Contact me for availability, bookings, and photography inquiries.</p>
+<div class="contact-links"><a href="mailto:Aubreyheffernan214@gmail.com">EMAIL AUBREY</a><a href="https://www.instagram.com/Heffernan_sports/" target="_blank" rel="noopener">INSTAGRAM</a></div></section>
+<footer><span>© 2026 AUKLIPZ · AUBREY HEFFERNAN</span><span>CREATED WITH A CAMERA AND A LITTLE CURIOSITY.</span></footer>
+</body></html>
